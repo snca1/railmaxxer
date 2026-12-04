@@ -1,0 +1,80 @@
+{
+  "rr_rail_top": {
+    "name": "rr_rail_top",
+    "mapTo": "rr_rail_top",
+    "class": "Material",
+    "persistentId": "937d68cc-2037-58d8-9f04-f1595e853232",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.7977,
+          0.7977,
+          0.8095,
+          1.0
+        ],
+        "metallicFactor": 1.0,
+        "roughnessFactor": 0.22,
+        "useAnisotropic": true
+      },
+      {},
+      {},
+      {}
+    ],
+    "materialTag0": "beamng",
+    "materialTag1": "railmaxxer",
+    "version": 1.5
+  },
+  "rr_crossbuck": {
+    "name": "rr_crossbuck",
+    "mapTo": "rr_crossbuck",
+    "class": "Material",
+    "persistentId": "2208cebc-a4b9-4fbc-a0af-e5acf8ed5e2d",
+    "Stages": [
+      {
+        "baseColorMap": "rr_crossbuck.color.png",
+        "baseColorFactor": [
+          0.9,
+          0.9,
+          0.9,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.45
+      },
+      {},
+      {},
+      {}
+    ],
+    "materialTag0": "beamng",
+    "materialTag1": "railmaxxer",
+    "version": 1.5
+  },
+  "rr_ballast": {
+    "name": "rr_ballast",
+    "mapTo": "rr_ballast",
+    "class": "Material",
+    "persistentId": "6b1f3c2e-8a4d-4f7e-9c21-5d3e7a90b412",
+    "groundType": "GRAVEL",
+    "Stages": [
+      {
+        "baseColorMap": "/assets/materials/decalroad/dirt/m_dirt_road_gravels/t_dirt_road_gravels_b.color.png",
+        "normalMap": "/assets/materials/decalroad/dirt/m_dirt_road_gravels/t_dirt_road_gravels_nm.normal.png",
+        "roughnessMap": "/assets/materials/decalroad/dirt/m_dirt_road_gravels/t_dirt_road_gravels_r.data.png",
+        "ambientOcclusionMap": "/assets/materials/decalroad/dirt/m_dirt_road_gravels/t_dirt_road_gravels_ao.data.png",
+        "baseColorFactor": [
+          0.8,
+          0.8,
+          0.8,
+          1.0
+        ],
+        "metallicFactor": 0.0
+      },
+      {},
+      {},
+      {}
+    ],
+    "materialTag0": "beamng",
+    "materialTag1": "railmaxxer",
+    "version": 1.5
+  }
+}
