@@ -4,7 +4,15 @@ Railmaxxer draws railroads the way Mesh Spline draws meshes. You click a spline 
 
 ## Install
 
-Copy `mod/` to `%LOCALAPPDATA%\BeamNG\BeamNG.drive\current\mods\unpacked\railmaxxer` (or run `tools/deploy.ps1`, which mirrors it there). In the World Editor the tool sits on the edit-mode toolbar as **Railroad** (the track icon). Its window is **Railroad (Railmaxxer)**.
+1. Download **[railmaxxer.zip](https://github.com/snca1/railmaxxer/releases/latest/download/railmaxxer.zip)** from the [latest release](https://github.com/snca1/railmaxxer/releases/latest).
+2. Drop the zip, still zipped, into `%LOCALAPPDATA%\BeamNG\BeamNG.drive\current\mods\`.
+3. Start BeamNG, or reload mods if it is already running.
+
+To update, download the new `railmaxxer.zip` and let it overwrite the old one.
+
+In the World Editor the tool sits on the edit-mode toolbar as **Railroad** (the track icon). Its window is **Railroad (Railmaxxer)**.
+
+**From source:** copy `mod/` to `%LOCALAPPDATA%\BeamNG\BeamNG.drive\current\mods\unpacked\railmaxxer`, or run `tools/deploy.ps1`, which mirrors it there. Remove the zip first so the two copies don't clash.
 
 ## Use
 
